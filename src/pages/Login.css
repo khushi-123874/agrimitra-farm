@@ -1,0 +1,243 @@
+/* Poora page center mein rakhne ke liye */
+.login-page-wrapper {
+  width: 100%;
+  min-height: calc(100vh - 80px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f3f6f4;
+  padding: 40px 20px;
+  box-sizing: border-box;
+}
+
+.login-auth-card {
+  display: flex;
+  width: 100%;
+  max-width: 900px;
+  background: #ffffff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  border: 1px solid #e2ebe5;
+}
+
+/* Left Panel */
+.login-left-panel {
+  width: 42%;
+  background: linear-gradient(180deg, #eef4f0 0%, #174c2c 100%);
+  padding: 30px 25px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-sizing: border-box;
+}
+
+.login-left-top h1 {
+  font-size: 24px;
+  color: #174c2c;
+  margin-bottom: 10px;
+  line-height: 1.3;
+}
+
+.login-left-top h1 span {
+  color: #2d7a46;
+}
+
+.login-left-top p {
+  font-size: 13px;
+  color: #3a5443;
+  line-height: 1.5;
+}
+
+.login-farmer-photo-box {
+  margin: 20px 0;
+  text-align: center;
+}
+
+.login-farmer-photo-box img {
+  width: 100%;
+  max-height: 220px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.login-feature-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  color: #ffffff;
+  font-size: 13.5px;
+}
+
+.login-feature-list li {
+  margin-bottom: 8px;
+}
+
+/* Right Panel */
+.login-right-panel {
+  width: 58%;
+  padding: 35px 40px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.login-form-header {
+  background-color: #174c2c;
+  color: #ffffff;
+  padding: 14px 20px;
+  border-radius: 8px;
+  margin-bottom: 24px;
+}
+
+.login-form-header h2 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.login-form-group {
+  margin-bottom: 18px;
+}
+
+.login-form-group label {
+  display: block;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: #1f3326;
+  margin-bottom: 6px;
+}
+
+.login-form-group label span {
+  color: #d9534f;
+}
+
+.login-form-group input[type="text"],
+.login-form-group input[type="password"] {
+  width: 100%;
+  padding: 11px 14px;
+  border: 1px solid #cbd5cf;
+  border-radius: 6px;
+  font-size: 14px;
+  background-color: #f9fbf9;
+  color: #222222;
+  box-sizing: border-box;
+  outline: none;
+}
+
+.login-form-group input:focus {
+  border-color: #174c2c;
+  background-color: #ffffff;
+}
+
+/* Password box aur Show button fix */
+.login-password-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.login-password-wrapper input {
+  width: 100%;
+  padding-right: 65px !important;
+}
+
+.login-toggle-btn {
+  position: absolute !important;
+  right: 10px !important;
+  top: 50% !important;
+  transform: translateY(-50%) !important;
+  width: auto !important;
+  min-width: auto !important;
+  background: transparent !important;
+  border: none !important;
+  color: #174c2c !important;
+  font-size: 13px !important;
+  font-weight: 600 !important;
+  cursor: pointer !important;
+  padding: 4px 8px !important;
+  margin: 0 !important;
+}
+
+.login-toggle-btn:hover {
+  background: transparent !important;
+  color: #0e331c !important;
+  text-decoration: underline;
+}
+
+.login-form-options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  font-size: 13px;
+}
+
+.login-checkbox-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  color: #333333;
+  white-space: nowrap;
+  margin: 0;
+}
+
+.login-checkbox-label input[type="checkbox"] {
+  width: auto !important;
+  margin: 0;
+  cursor: pointer;
+}
+
+
+.login-forgot-link {
+  color: #174c2c;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.login-forgot-link:hover {
+  text-decoration: underline;
+}
+
+.login-submit-btn {
+  width: 100%;
+  padding: 12px;
+  background-color: #174c2c;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.login-submit-btn:hover {
+  background-color: #123c22;
+}
+
+.login-switch-auth {
+  text-align: center;
+  margin-top: 18px;
+  font-size: 13.5px;
+  color: #444444;
+}
+
+.login-switch-auth a {
+  color: #174c2c;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .login-auth-card {
+    flex-direction: column;
+  }
+  .login-left-panel,
+  .login-right-panel {
+    width: 100%;
+  }
+}

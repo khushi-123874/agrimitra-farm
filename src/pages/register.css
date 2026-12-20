@@ -1,0 +1,200 @@
+.register-page {
+  min-height: 100vh;
+  padding: 35px 5%;
+  background: linear-gradient(rgba(220,240,210,0.45),
+              rgba(220,240,210,0.45)),
+              url("farm.jpg") center / cover fixed;
+  background-color: #e1efda;
+  color: #203b27;
+}
+
+.registration {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 32% 68%;
+  background: white;
+  border-radius: 22px;
+  padding: 16px;
+  box-shadow: 0 8px 30px #183d2530;
+  gap: 18px;
+  overflow: hidden;
+}
+
+/* Left information panel */
+.registration .info {
+  background: #edf6e7;
+  border-radius: 15px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.registration .intro {
+  padding: 24px 20px;
+}
+
+.registration .intro h2 {
+  font-size: 30px;
+  line-height: 1.2;
+  color: #172a1b;
+  margin-bottom: 12px;
+}
+
+.registration .intro h2 span {
+  color: #24883b;
+}
+
+.registration .intro p {
+  font-size: 17px;
+  line-height: 1.5;
+}
+
+.registration .farmer-photo {
+  width: 100%;
+  height: 290px;
+  object-fit: cover;
+  display: block;
+}
+
+.registration .features {
+  background: #174c2c;
+  color: white;
+  padding: 22px;
+  flex-grow: 1;
+}
+
+.registration .features h3 {
+  margin-bottom: 14px;
+  font-size: 19px;
+}
+
+.registration .features ul {
+  list-style: none;
+}
+
+.registration .features li {
+  margin: 12px 0;
+  font-size: 16px;
+}
+
+/* Right registration form */
+.registration .form-panel {
+  padding: 0 4px 12px;
+}
+
+.registration .form-heading {
+  background: #174c2c;
+  color: white;
+  padding: 18px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.registration .form-heading h1 {
+  font-size: 27px;
+}
+
+.registration .fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.registration label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+.registration input,
+.registration select,
+.registration textarea {
+  width: 100%;
+  padding: 11px;
+  border: 1px solid #c6d4c5;
+  border-radius: 7px;
+  background: #fafcf9;
+  font-size: 15px;
+}
+
+.registration input:focus,
+.registration select:focus,
+.registration textarea:focus {
+  outline: 2px solid #4c9b55;
+}
+
+.registration .full {
+  grid-column: 1 / -1;
+}
+
+.registration .farm-size {
+  display: flex;
+  gap: 8px;
+}
+
+.registration .farm-size select {
+  max-width: 130px;
+}
+
+.registration .terms {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 18px 0;
+  font-weight: normal;
+}
+
+.registration .terms input {
+  width: auto;
+}
+
+.registration button {
+  width: 100%;
+  padding: 13px;
+  background: #174c2c;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.registration button:hover {
+  background: #246b3d;
+}
+
+.registration .login {
+  text-align: center;
+  margin-top: 15px;
+}
+
+.registration .login a {
+  color: #176331;
+  font-weight: bold;
+}
+
+.registration #message {
+  text-align: center;
+  margin-top: 12px;
+  font-weight: bold;
+}
+
+@media (max-width: 760px) {
+  .register-page {
+    padding: 15px;
+  }
+
+  .registration {
+    grid-template-columns: 1fr;
+  }
+
+  .registration .fields {
+    grid-template-columns: 1fr;
+  }
+
+  .registration .farmer-photo {
+    height: 220px;
+  }
+}
